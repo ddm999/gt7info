@@ -121,3 +121,13 @@ ID,Name,Base,Country,Category,Length,LongestStraight,ElevationDiff,Altitude,MinT
 2002,Eiger Nordwand Reverse,39,16,original,2436,250,90,2016,?,?,?,?,?,?,2,1,?,0,11,1
 2003,Yas Marina Circuit,40,21,circuit,5281,1233,11,2,0,0,0,0,0,0,1,0,?,0,16,1
 2004,Circuit Gilles-Villeneuve,41,14,circuit,4361,1173,5,13,?,?,?,?,?,?,1,0,?,0,14,1
+2005,Autumn Ring,42,2,original,2950,425,25,?,?,?,?,?,?,?,1,0,?,0,17,1
+2006,Autumn Ring Reverse,42,2,original,2950,425,25,?,?,?,?,?,?,?,2,1,?,0,17,1
+2007,Autumn Ring - Mini,42,2,original,1285,250,16,?,?,?,?,?,?,?,3,0,?,0,11,1
+2008,Autumn Ring - Mini Reverse,42,2,original,1285,250,16,?,?,?,?,?,?,?,4,1,?,0,11,1
+2009,Autumn Ring - East,42,2,original,5323,920,53,?,?,?,?,?,?,?,5,0,?,0,27,1
+2010,Autumn Ring - East Reverse,42,2,original,5323,920,53,?,?,?,?,?,?,?,6,1,?,0,27,1
+2011,Autumn Ring - West,42,2,original,6350,750,66,?,?,?,?,?,?,?,7,0,?,0,32,1
+2012,Autumn Ring - West Reverse,42,2,original,6350,750,66,?,?,?,?,?,?,?,8,1,?,0,32,1
+2013,Autumn Ring - Grand Prix,42,2,original,8723,920,66,?,?,?,?,?,?,?,9,0,?,0,42,1
+2014,Autumn Ring - Grand Prix Reverse,42,2,original,8723,920,66,?,?,?,?,?,?,?,10,1,?,0,42,1
